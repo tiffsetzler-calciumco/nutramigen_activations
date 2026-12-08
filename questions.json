@@ -41,15 +41,15 @@
       "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-      "id": "peanut",
-      "label": "Peanut ornament",
+      "id": "utensils",
+      "label": "Utensils ornament",
       "x": 25,
       "y": 70.7,
       "hang": 60.7,
       "size": 27,
-      "before": "peanut.png",
-      "after": "peanut-butter.png",
-      "incorrectImage": "peanut-butter-incorrect.png",
+      "before": "utensils-solution.png",
+      "after": "utensils-problem.png",
+      "incorrectImage": "utensils-incorrect.png",
       "question": "Lorem ipsum dolor sit amet, consectetur adipiscing elit?",
       "answers": [
         "Lorem ipsum dolor sit amet",
