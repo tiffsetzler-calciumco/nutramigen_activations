@@ -45,7 +45,7 @@
               >
                 <span class="ornament__string" aria-hidden="true"></span>
                 <span class="ornament__inner">
-                  <img class="ornament__before" src="img/{{#if mobileImage}}{{mobileImage}}{{else}}{{before}}{{/if}}" alt="" draggable="false" />
+                  <img class="ornament__before" src="img/{{before}}" alt="" draggable="false" />
                   <img class="ornament__after" src="img/{{after}}" data-incorrect-src="img/{{incorrectImage}}" alt="" draggable="false" />
                 </span>
               </button>
@@ -75,7 +75,7 @@
         {{#each questions}}
           <article class="question" data-id="{{id}}" data-correct="{{correctIndex}}" hidden>
             <figure class="question__figure">
-              <img class="question__image question__image--before" src="img/{{before}}" alt="" />
+              <img class="question__image question__image--before" src="img/{{#if questionImage}}{{questionImage}}{{else}}{{before}}{{/if}}" alt="" />
               <img
                 class="question__image question__image--after"
                 src="img/{{after}}"
