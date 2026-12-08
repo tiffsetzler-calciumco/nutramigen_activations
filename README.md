@@ -115,7 +115,6 @@ Keep the `class="js-…"` names and the `data-…` attributes, because the game 
 | `hang` | Where the ornament's string attaches: % of the background image from the top |
 | `size` | Ornament width as % of the background image's width |
 | `before` | "Problem" ornament (`-problem.png`): shown on the mobile and on the question screen before the question is answered. A file name from `img/`. |
-| `questionImage` | Optional. Shown on the question screen before answering instead of `before` (the mobile still shows `before`). |
 | `after` | "Solution" ornament (`-solution.png`): shown on the question screen and on the mobile after a **correct** answer |
 | `answers` | Exactly 4 |
 | `correct` | `"A"`, `"B"`, `"C"` or `"D"` |

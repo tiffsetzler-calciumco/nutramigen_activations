@@ -47,7 +47,6 @@
       "y": 70.7,
       "hang": 60.7,
       "size": 27,
-      "questionImage": "happy-plate-solution.png",
       "before": "utensils-problem.png",
       "after": "happy-plate-solution.png",
       "incorrectImage": "happy-plate-incorrect.png",
