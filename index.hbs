@@ -45,7 +45,7 @@
               >
                 <span class="ornament__string" aria-hidden="true"></span>
                 <span class="ornament__inner">
-                  <img class="ornament__before" src="img/{{before}}" alt="" draggable="false" />
+                  <img class="ornament__before" src="img/{{#if mobileImage}}{{mobileImage}}{{else}}{{before}}{{/if}}" alt="" draggable="false" />
                   <img class="ornament__after" src="img/{{after}}" data-incorrect-src="img/{{incorrectImage}}" alt="" draggable="false" />
                 </span>
               </button>

@@ -111,9 +111,12 @@ Keep the `class="js-…"` names and the `data-…` attributes, because the game 
 | --- | --- |
 | `id` | Unique short name |
 | `label` | What screen readers announce for the ornament |
-| `x`, `y` | Where the ornament hangs on the mobile: % from the left, % from the top |
-| `before` | "Problem" ornament (`-problem.png`): what the mobile shows before the question is answered. A file name from `img/`. |
-| `after` | "Solution" ornament (`-solution.png`): shown on the question screen, and on the mobile after a **correct** answer |
+| `x`, `y` | Centre of the ornament on the mobile: % of the background image from the left, % from the top |
+| `hang` | Where the ornament's string attaches: % of the background image from the top |
+| `size` | Ornament width as % of the background image's width |
+| `before` | "Problem" ornament (`-problem.png`): shown on the mobile and on the question screen before the question is answered. A file name from `img/`. |
+| `mobileImage` | Optional. Shown on the mobile before answering instead of `before` (the question screen still starts on `before`). |
+| `after` | "Solution" ornament (`-solution.png`): shown on the question screen and on the mobile after a **correct** answer |
 | `answers` | Exactly 4 |
 | `correct` | `"A"`, `"B"`, `"C"` or `"D"` |
 | `info` | The statement shown under the result |
