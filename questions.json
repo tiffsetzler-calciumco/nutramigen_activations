@@ -47,8 +47,9 @@
       "y": 70.7,
       "hang": 60.7,
       "size": 27,
-      "before": "peanut.svg",
-      "after": "peanut-butter.svg",
+      "before": "peanut.png",
+      "after": "peanut-butter.png",
+      "incorrectImage": "peanut-butter-incorrect.png",
       "question": "Lorem ipsum dolor sit amet, consectetur adipiscing elit?",
       "answers": [
         "Lorem ipsum dolor sit amet",
