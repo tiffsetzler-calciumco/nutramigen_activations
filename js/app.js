@@ -16,7 +16,7 @@ const screens = {
   end: $("#screen-end"),
 };
 const scene = $("#scene");
-const ornaments = $$(".ornament");
+const ornaments = $$("#scene .ornament");
 const articles = $$(".question");
 const TOTAL = articles.length;
 // Remember each "solution" image so a wrong answer can be undone on reset.
@@ -60,6 +60,13 @@ async function selectOrnament(ornament) {
 
 ornaments.forEach((o) => o.addEventListener("click", () => selectOrnament(o)));
 anim.swayOrnaments(ornaments);
+anim.swayOrnaments($$("#screen-attract .ornament"));
+
+// Higher ornaments draw in front of the ones hanging below them, so a lower
+// ornament's string can tuck up behind the one above it.
+$$(".ornament").forEach((o) => {
+  o.style.zIndex = String(1000 - Math.round(parseFloat(o.style.getPropertyValue("--y")) * 10));
+});
 
 /* ---------------- questions ---------------- */
 function updateProgress() {

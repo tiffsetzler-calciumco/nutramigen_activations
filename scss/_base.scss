@@ -51,6 +51,7 @@ button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulat
   position: absolute;
   inset: 0 0 auto;
   height: 40%;
+  z-index: 1; // above the background/ornaments, below the text
   background: linear-gradient(rgba(0, 0, 0, 0.6), transparent);
   pointer-events: none;
 }

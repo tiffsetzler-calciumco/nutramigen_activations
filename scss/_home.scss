@@ -14,17 +14,23 @@
 }
 
 // The background image and the ornaments share one box with the image's
-// proportions, scaled like `background-size: cover` (anchored top-centre).
-// So the x/y/hang/size %s in questions.json always line up with the mobile in the picture.
+// proportions, scaled like `background-size: cover`. So the x/y/hang/size %s
+// in questions.json always line up with the mobile in the picture.
+// Used on the home screen (.ornaments--home) and the attract screen (.ornaments--attract).
 .ornaments {
   position: absolute;
+  z-index: 0;
   top: 0;
   left: 50%;
-  width: max(100cqw, 100cqh * #{$bg-mobile-ratio});
-  aspect-ratio: #{$bg-mobile-ratio};
+  width: max(100cqw, 100cqh * var(--ratio));
+  aspect-ratio: var(--ratio);
   translate: -50% 0;
   container-type: size;
-  background: url("../img/#{$bg-mobile}") center / 100% 100% no-repeat;
+  background: var(--bg) center / 100% 100% no-repeat;
+}
+.ornaments--home {
+  --ratio: #{$bg-mobile-ratio};
+  --bg: url("../img/#{$bg-mobile}"); // anchored top-centre
 }
 
 // --x, --y (centre), --hang (where the string attaches) and --size are unitless %s of the background
@@ -51,7 +57,7 @@
   position: absolute;
   left: 50%;
   bottom: 50%; // runs from the ornament's centre (hidden behind the art) up to the attach point
-  width: 1.5px;
+  width: 1px; // 1px stays crisp wherever it lands; 1.5px smears across 2–3 screen pixels
   height: calc((var(--y) - var(--hang)) * 1cqh);
   background: $ornament-string-color;
 }
@@ -65,7 +71,8 @@
 }
 
 .ornament__before,
-.ornament__after {
+.ornament__after,
+.ornament__img {
   position: absolute;
   inset: 0;
   width: 100%;

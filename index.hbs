@@ -17,6 +17,15 @@
    <main id="app">
       {{!-- ============ 1. ATTRACT: "Tap anywhere to begin" ============ --}}
       <section id="screen-attract" class="screen screen--attract is-active" aria-labelledby="attract-title">
+        {{!-- every question's "solution" ornament, swaying on the mobile; positions = each question's "attract" values --}}
+        <div class="ornaments ornaments--attract" aria-hidden="true">
+          {{#each questions}}
+            <span class="ornament" style="--x: {{attract.x}}; --y: {{attract.y}}; --hang: {{attract.hang}}; --size: {{attract.size}}">
+              <span class="ornament__string"></span>
+              <span class="ornament__inner"><img class="ornament__img" src="img/{{after}}" alt="" draggable="false" /></span>
+            </span>
+          {{/each}}
+        </div>
         <div class="hero">
           <h1 id="attract-title" class="hero__title">Is your CMPA knowledge ahead of what comes next?</h1>
           <p class="hero__subtitle">or is the risk of future allergic manifestations going unrecognized?</p>
@@ -34,7 +43,7 @@
             <p class="hero__subtitle">Can you flip their CMPA story?</p>
           </div>
 
-          <div class="ornaments">
+          <div class="ornaments ornaments--home">
             {{#each questions}}
               <button
                 class="ornament"

@@ -2,6 +2,7 @@
 
 .hero {
   position: relative;
+  z-index: 2;
   padding: max(28px, env(safe-area-inset-top)) $gutter 0;
   text-align: center;
   color: $color-on-dark;
@@ -24,6 +25,7 @@
 
 .tap-cta {
   position: absolute;
+  z-index: 2;
   left: $gutter;
   right: $gutter;
   bottom: calc($footer-h + 40px);

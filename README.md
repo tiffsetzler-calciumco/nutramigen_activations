@@ -114,6 +114,7 @@ Keep the `class="js-…"` names and the `data-…` attributes, because the game 
 | `x`, `y` | Centre of the ornament on the mobile: % of the background image from the left, % from the top |
 | `hang` | Where the ornament's string attaches: % of the background image from the top |
 | `size` | Ornament width as % of the background image's width |
+| `attract` | `{ "x", "y", "hang", "size" }`: where this question's solution ornament (`after`) sways on the attract screen, in the same units, measured on `attract-background-alt.png` |
 | `before` | "Problem" ornament (`-problem.png`): shown on the mobile and on the question screen before the question is answered. A file name from `img/`. |
 | `after` | "Solution" ornament (`-solution.png`): shown on the question screen and on the mobile after a **correct** answer |
 | `answers` | Exactly 4 |

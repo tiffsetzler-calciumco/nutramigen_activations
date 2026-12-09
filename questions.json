@@ -18,7 +18,13 @@
         "Lorem ipsum dolor sit amet"
       ],
       "correct": "A",
-      "info": "Only Nutramigen has been clinically shown to help babies relieve CMPA symptoms, outgrow CMPA, and disrupt the atopic march!"
+      "info": "Only Nutramigen has been clinically shown to help babies relieve CMPA symptoms, outgrow CMPA, and disrupt the atopic march!",
+      "attract": {
+        "x": 49.4,
+        "y": 60.9,
+        "hang": 43.3,
+        "size": 29.3
+      }
     },
     {
       "id": "inhaler",
@@ -38,7 +44,13 @@
         "Lorem ipsum dolor sit amet"
       ],
       "correct": "B",
-      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "attract": {
+        "x": 26.3,
+        "y": 54.2,
+        "hang": 41.5,
+        "size": 21.2
+      }
     },
     {
       "id": "utensils",
@@ -58,7 +70,13 @@
         "Lorem ipsum dolor sit amet"
       ],
       "correct": "C",
-      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "attract": {
+        "x": 26.9,
+        "y": 69.2,
+        "hang": 54.2,
+        "size": 25.4
+      }
     },
     {
       "id": "baby",
@@ -78,7 +96,13 @@
         "Lorem ipsum dolor sit amet"
       ],
       "correct": "D",
-      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "attract": {
+        "x": 71.1,
+        "y": 59.1,
+        "hang": 44.0,
+        "size": 21.8
+      }
     },
     {
       "id": "tissue",
@@ -98,7 +122,13 @@
         "Lorem ipsum dolor sit amet"
       ],
       "correct": "C",
-      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      "info": "Nutramigen statement lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "attract": {
+        "x": 71.9,
+        "y": 70.9,
+        "hang": 59.1,
+        "size": 23.9
+      }
     }
   ]
 }

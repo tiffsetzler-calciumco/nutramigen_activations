@@ -1,10 +1,20 @@
 // =========================================================
 // 1. Attract
+// The swaying ornaments use the same .ornaments / .ornament styles as the
+// home screen (see _home.scss); positions are each question's "attract" values.
 // =========================================================
 @use "variables" as *;
 
 .screen--attract {
   cursor: pointer;
-  background: url("../img/#{$bg-attract}") center / cover no-repeat;
+  overflow: hidden;
+  container-type: size;
+  background: $color-bg;
+}
+.ornaments--attract {
+  --ratio: #{$bg-attract-ratio};
+  --bg: url("../img/#{$bg-attract}");
+  top: 50%; // anchored centre, like the old `background: center / cover`
+  translate: -50% -50%;
 }
 .screen--attract .tap-cta { bottom: 48px; }

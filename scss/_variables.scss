@@ -24,10 +24,11 @@ $max-width: 520px; // portrait / phone layout
 $footer-h: 56px;
 
 // Images (file names in /img)
-$bg-attract: "attract-background.png";
+$bg-attract: "attract-background-alt.png"; // no ornaments: they are added on top and sway
+$bg-attract-ratio: "1080 / 1784"; // width / height of the attract image
 $bg-mobile: "mobile-background.png";
 $bg-mobile-ratio: "483 / 814"; // width / height of mobile-background.png — update if the image changes
 $bg-end: "attract-background.png";
 
 // Ornaments on the mobile (position + size live in questions.json)
-$ornament-string-color: rgba(255, 255, 255, 0.6);
+$ornament-string-color: rgba(255, 255, 255, 0.85);
